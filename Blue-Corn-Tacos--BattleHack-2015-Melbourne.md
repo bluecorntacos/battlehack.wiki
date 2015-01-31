@@ -2,10 +2,10 @@
 
 
 ## Team members 
-* Mellisa Hankins (Front End Dev) @mi3ll
-* Alexander McLeod (Front End Dev) @MaiLaoShi
-* Roslyn Lau (UX Design) @Hiya_Roz
-* Sam Lee (Project management and all round ideas ninja) 
+* Mellisa Hankins (Front End Dev) [@mi3ll](https://twitter.com/mi3ll)
+* Alexander McLeod (Front End Dev) [@MaiLaoShi](https://twitter.com/MaiLaoshi)
+* Roslyn Lau (UX Design) [@Hiya_Roz](https://twitter.com/Hiya_Roz) 
+* Sam Lee (Project management and all round ideas ninja) [Linkedin](https://au.linkedin.com/in/aspiringentrepreneur)
 
 ## The Problem
 From [ESTA Emergency Markers](http://www.esta.vic.gov.au/Our+Role/Our+Services/Emergency+Markers)
