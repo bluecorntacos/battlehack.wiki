@@ -15,12 +15,13 @@ However, the ETSA Markers exist as fixed geo locations and is available as open 
 
 We believe this is a primitive system that could be easily improved with the use of mobile technology to reduce response times by improving accuracy. In a time sensitive situation, an incremental reduction in response times is a key success factor for response delivery.
 
+
 ## The Solution
 We propose a single purpose mobile app to bridge the divide between the ETSA marker location and the location of the incident. This would allow the "innocent by stander" to take action and be rewarded for their efforts.
 The app would allow push notifications from ETSA operators and allow users to take control of a situation where they are aware and want to help but don't know how.
  
 ## Application / Relevance
-
+Given the increase demand for ESTA services due to urbanisation and increased population, this app is highly relevant to the efficient delivery. 
 ##Data sets
 
 ##Links
