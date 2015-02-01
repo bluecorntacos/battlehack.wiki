@@ -33,7 +33,8 @@ The app would allow push notifications from ETSA operators and allow users to ta
 
 ##Future functionality
 Extensions to the minimum viable product include:
-* a closer integration with St John's Ambulance;
+* a closer integration with St John's Ambulance
+* First aid certification register  
 
 
 ### Copyright 
